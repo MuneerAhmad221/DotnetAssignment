@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="UserNotFound" xml:space="preserve"><value>பயனர் காணப்படவில்லை.</value></data>
+  <data name="UserExists" xml:space="preserve"><value>அதே பயனர் பெயர் அல்லது மின்னஞ்சலுடன் பயனர் ஏற்கனவே உள்ளது.</value></data>
+  <data name="UserOrRoleMissing" xml:space="preserve"><value>பயனர் அல்லது பாத்திரம் கிடைக்கவில்லை.</value></data>
+  <data name="RoleAssigned" xml:space="preserve"><value>பாத்திரம் வெற்றிகரமாக ஒதுக்கப்பட்டது.</value></data>
+  <data name="RoleExists" xml:space="preserve"><value>பாத்திரம் ஏற்கனவே உள்ளது.</value></data>
+  <data name="RoleNotFound" xml:space="preserve"><value>பாத்திரம் கிடைக்கவில்லை.</value></data>
+  <data name="Registered" xml:space="preserve"><value>பதிவு வெற்றிகரமாக முடிந்தது.</value></data>
+  <data name="InvalidCredentials" xml:space="preserve"><value>தவறான பயனர் பெயர்/மின்னஞ்சல் அல்லது கடவுச்சொல்.</value></data>
+  <data name="InvalidRefresh" xml:space="preserve"><value>தவறான அல்லது காலாவதியான ரிஃப்ரெஷ் டோக்கன்.</value></data>
+</root>
